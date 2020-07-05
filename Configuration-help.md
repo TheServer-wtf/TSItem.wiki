@@ -10,6 +10,8 @@ onjoin:
   - 'forcehotbar$menu:3'
   # Place the item in the first available slot. If no slot is available, this will fail silently.
   - 'hotbar$cmd'
+# if set to true, the plugin will ignore the onjoin section
+disableonjoin: false
 # List of items
 items:
   # The key can be anything, but must be in valid YAML format
@@ -24,6 +26,8 @@ items:
       - '&fthe item'
     # Amount of item
     amount: 1
+    # If this is set, when the player has the permission below, the item will be given to them
+    execute: menu
     # If this is set, only players with this permission will get the item
     permission: ''
     # If you have a resource pack and you use a custom model, provide the CustomModelData NBT tag here
