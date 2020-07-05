@@ -26,6 +26,8 @@ items:
     amount: 1
     # If this is set, only players with this permission will get the item
     permission: ''
+    # If you have a resource pack and you use a custom model, provide the CustomModelData NBT tag here
+    custommodeldata: 123
     # The function of the item
     function: menu
     # The menu to open when clicked
